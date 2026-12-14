@@ -1,5 +1,5 @@
 {
- "updated": 1797259872028,
+ "updated": 1797259897092,
  "apps": [
   {
    "id": "app_pw",
@@ -49,11 +49,12 @@
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
-     "url": "https://growthway-ui.github.io/EduArya-Parmar-/",
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/3a26be303f00f912623034eb-63445.avif"
   },
   {
    "id": "app_vidyakul",
