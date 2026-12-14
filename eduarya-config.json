@@ -1,5 +1,5 @@
 {
- "updated": 1797260070714,
+ "updated": 1797260105282,
  "apps": [
   {
    "id": "app_pw",
@@ -86,31 +86,17 @@
   },
   {
    "id": "app_next_topper",
-   "name": "eduNextTopper",
+   "name": "EduArya NextTopper",
    "credit": "Prashant Kirad",
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
-     "url": "https://asmultiverse.app/?tab=home&app=5eb393ee95fab7468a79d182",
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/nexttoppers",
      "best": true
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://nt.nexthope.cc.cd/",
-     "best": false
-    },
-    {
-     "name": "SERVER 3",
-     "url": "https://studypanda.live/nt",
-     "best": false
-    },
-    {
-     "name": "SERVER 4",
-     "url": "https://nt.streamfiles.eu.org/",
-     "best": false
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/f84787b3ba49676209800645-63459.avif"
   },
   {
    "id": "app_unacademy",
