@@ -1,5 +1,5 @@
 {
- "updated": 1797259912290,
+ "updated": 1797260070714,
  "apps": [
   {
    "id": "app_pw",
@@ -119,21 +119,12 @@
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
-     "url": "https://studypanda.live/ud",
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/unacademy",
      "best": true
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://nexthope.site/unacademy/",
-     "best": false
-    },
-    {
-     "name": "📥 OFFLINE SERVER",
-     "url": "https://nexthope.site/uncoffline/",
-     "best": false
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/cbef83aea9fd11cf3a32f66d-63461.avif"
   },
   {
    "id": "app_selection_way",
