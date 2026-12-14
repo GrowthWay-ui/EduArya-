@@ -1,5 +1,5 @@
 {
- "updated": 1797260105282,
+ "updated": 1797260297475,
  "apps": [
   {
    "id": "app_pw",
@@ -156,25 +156,11 @@
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://asmultiverse.app/?tab=home&app=69d6a2a167a3a4263ae3d0d0",
-     "best": false
-    },
-    {
-     "name": "SERVER 2",
      "url": "https://studypanda.live/missionjeet",
-     "best": false
-    },
-    {
-     "name": "SERVER 3",
-     "url": "https://nexthope.site/mj/",
-     "best": false
-    },
-    {
-     "name": "SERVER 4",
-     "url": "https://mj.streamfiles.eu.org/",
-     "best": false
+     "best": true
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/8598ecbaadc8e48d1760cda5-64240.avif"
   },
   {
    "id": "app_apna_college",
