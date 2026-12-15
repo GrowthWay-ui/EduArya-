@@ -1,5 +1,5 @@
 {
- "updated": 1797295254930,
+ "updated": 1797295402770,
  "apps": [
   {
    "id": "app_pw",
@@ -261,10 +261,11 @@
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://others.streamfiles.eu.org/iit/",
+     "url": "https://youtube.com/@iitschoolapp?si=H2YpC_ZminZ_rg9U",
      "best": false
     }
-   ]
+   ],
+   "logo": "https://i.ibb.co/DP0NDYbY/20261012-120550.jpg"
   },
   {
    "id": "app_master_sahab",
