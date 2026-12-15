@@ -1,5 +1,5 @@
 {
- "updated": 1797296625885,
+ "updated": 1797296630118,
  "apps": [
   {
    "id": "app_pw",
@@ -114,6 +114,20 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/2f5fd2c8aaa8e021c265ab4d-63439.avif"
   },
   {
+   "id": "app_vidyakul",
+   "name": "EduArya Vidyakul",
+   "credit": "Tarun Saini",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/487eb411e66cfa2f5c78e1f8-63452.avif"
+  },
+  {
    "id": "app_mxnzi7m3",
    "name": "EduArya Utkarsh Classes",
    "credit": "Utkarsh",
@@ -139,20 +153,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/3a26be303f00f912623034eb-63445.avif"
-  },
-  {
-   "id": "app_vidyakul",
-   "name": "EduArya Vidyakul",
-   "credit": "Tarun Saini",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/487eb411e66cfa2f5c78e1f8-63452.avif"
   },
   {
    "id": "app_mwubkbva",
