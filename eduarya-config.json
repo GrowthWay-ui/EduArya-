@@ -1,5 +1,5 @@
 {
- "updated": 1797293579873,
+ "updated": 1797294168190,
  "apps": [
   {
    "id": "app_pw",
@@ -182,10 +182,11 @@
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://asmultiverse.app/?tab=home&app=5eb393ee95fab7468a79456669",
-     "best": false
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/f8affee5944bce1236694a78-64242.avif"
   },
   {
    "id": "app_studyiq",
