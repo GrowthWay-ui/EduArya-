@@ -1,5 +1,5 @@
 {
- "updated": 1797295982943,
+ "updated": 1797296013331,
  "apps": [
   {
    "id": "app_pw",
@@ -414,6 +414,19 @@
    "id": "app_mxnzlttr",
    "name": "EduArya TESTBOOK",
    "credit": "TESTBOOK",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ]
+  },
+  {
+   "id": "app_mxnzmere",
+   "name": "EduArya Eduteria",
+   "credit": "Eduteria",
    "logo": "",
    "servers": [
     {
