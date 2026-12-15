@@ -1,5 +1,5 @@
 {
- "updated": 1797296747276,
+ "updated": 1797296752969,
  "apps": [
   {
    "id": "app_pw",
@@ -68,14 +68,14 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
   },
   {
-   "id": "app_mxnzf25c",
-   "name": "EduArya Munil Sir",
-   "credit": "Munil Sir",
-   "logo": "",
+   "id": "app_mxo01wqi",
+   "name": "Disha Online Classes 🤩",
+   "credit": "Sanjay Sir",
+   "logo": "https://ibb.co/fdWMyJZV",
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://studypanda.live/munilsir",
+     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
    ]
@@ -98,6 +98,19 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/cbef83aea9fd11cf3a32f66d-63461.avif"
+  },
+  {
+   "id": "app_mxnzf25c",
+   "name": "EduArya Munil Sir",
+   "credit": "Munil Sir",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/munilsir",
+     "best": true
+    }
+   ]
   },
   {
    "id": "app_vidyakul",
@@ -126,19 +139,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/2f5fd2c8aaa8e021c265ab4d-63439.avif"
-  },
-  {
-   "id": "app_mxo01wqi",
-   "name": "Disha Online Classes 🤩",
-   "credit": "Sanjay Sir",
-   "logo": "https://ibb.co/fdWMyJZV",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ]
   },
   {
    "id": "app_mxnzi7m3",
