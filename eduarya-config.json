@@ -1,5 +1,5 @@
 {
- "updated": 1797295952641,
+ "updated": 1797295982943,
  "apps": [
   {
    "id": "app_pw",
@@ -401,6 +401,19 @@
    "id": "app_mxnzlc9p",
    "name": "EduArya KGS",
    "credit": "Khan Sir",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ]
+  },
+  {
+   "id": "app_mxnzlttr",
+   "name": "EduArya TESTBOOK",
+   "credit": "TESTBOOK",
    "logo": "",
    "servers": [
     {
