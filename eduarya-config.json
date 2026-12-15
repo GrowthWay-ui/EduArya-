@@ -1,5 +1,5 @@
 {
- "updated": 1797296577120,
+ "updated": 1797296593613,
  "apps": [
   {
    "id": "app_pw",
@@ -14,34 +14,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/6f362ccea6f291ce7ef54ae1-63434.avif"
-  },
-  {
-   "id": "app_rwa",
-   "name": "EduArya RWA",
-   "credit": "Ankit Bhati",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/2f5fd2c8aaa8e021c265ab4d-63439.avif"
-  },
-  {
-   "id": "app_parmar",
-   "name": "EduArya Parmar",
-   "credit": "Parmar Sir",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/3a26be303f00f912623034eb-63445.avif"
   },
   {
    "id": "app_vidyakul",
@@ -72,6 +44,20 @@
    "logo": "https://i.ibb.co/SXf67VDr/tblogo.webp"
   },
   {
+   "id": "app_rwa",
+   "name": "EduArya RWA",
+   "credit": "Ankit Bhati",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/2f5fd2c8aaa8e021c265ab4d-63439.avif"
+  },
+  {
    "id": "app_next_topper",
    "name": "EduArya NextTopper",
    "credit": "Prashant Kirad",
@@ -94,6 +80,20 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/f84787b3ba49676209800645-63459.avif"
+  },
+  {
+   "id": "app_parmar",
+   "name": "EduArya Parmar",
+   "credit": "Parmar Sir",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/3a26be303f00f912623034eb-63445.avif"
   },
   {
    "id": "app_science_and_fun",
