@@ -1,5 +1,5 @@
 {
- "updated": 1797294503872,
+ "updated": 1797294695114,
  "apps": [
   {
    "id": "app_pw",
@@ -318,10 +318,16 @@
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://tw.nexthope.cc.cd/",
+     "url": "https://youtube.com/@topperswisdom?si=td-8qBMxtxoN8nvX",
      "best": false
+    },
+    {
+     "name": "SERVER 2",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
     }
-   ]
+   ],
+   "logo": "https://i.ibb.co/5h5x6G8P/20261012-121352.jpg"
   }
  ],
  "tests": [
