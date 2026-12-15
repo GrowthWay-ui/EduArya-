@@ -1,5 +1,5 @@
 {
- "updated": 1797294401015,
+ "updated": 1797294503872,
  "apps": [
   {
    "id": "app_pw",
@@ -224,10 +224,16 @@
    "servers": [
     {
      "name": "SERVER 1",
+     "url": "https://studypanda.live/cdsjourney",
+     "best": true
+    },
+    {
+     "name": "SERVER 2",
      "url": "https://cds.streamfiles.eu.org/",
      "best": false
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/42f6cc08117975bd6ec5864f-64248.avif"
   },
   {
    "id": "app_vibrant",
