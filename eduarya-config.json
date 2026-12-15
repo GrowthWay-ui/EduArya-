@@ -1,5 +1,5 @@
 {
- "updated": 1797293497959,
+ "updated": 1797293538824,
  "apps": [
   {
    "id": "app_pw",
@@ -93,6 +93,11 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/nexttoppers",
+     "best": false
+    },
+    {
+     "name": "SERVER 2",
+     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
    ],
