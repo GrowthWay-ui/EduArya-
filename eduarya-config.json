@@ -1,5 +1,5 @@
 {
- "updated": 1797295722396,
+ "updated": 1797295730166,
  "apps": [
   {
    "id": "app_pw",
@@ -118,6 +118,19 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
   },
   {
+   "id": "app_mxnzf25c",
+   "name": "EduArya Munil Sir",
+   "credit": "Munil Sir",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/munilsir",
+     "best": true
+    }
+   ]
+  },
+  {
    "id": "app_unacademy",
    "name": "EduArya UNACADEMY",
    "credit": "Gaurav Munjal",
@@ -201,19 +214,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/8598ecbaadc8e48d1760cda5-64240.avif"
-  },
-  {
-   "id": "app_mxnzf25c",
-   "name": "EduArya Munil Sir",
-   "credit": "Munil Sir",
-   "logo": "",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/munilsir",
-     "best": true
-    }
-   ]
   },
   {
    "id": "app_studyiq",
