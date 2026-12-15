@@ -1,6 +1,19 @@
 {
- "updated": 1797296759911,
+ "updated": 1797296763684,
  "apps": [
+  {
+   "id": "app_mxo01wqi",
+   "name": "Disha Online Classes 🤩",
+   "credit": "Sanjay Sir",
+   "logo": "https://ibb.co/fdWMyJZV",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ]
+  },
   {
    "id": "app_pw",
    "name": "PW",
@@ -28,19 +41,6 @@
     }
    ],
    "logo": "https://i.ibb.co/SXf67VDr/tblogo.webp"
-  },
-  {
-   "id": "app_mxo01wqi",
-   "name": "Disha Online Classes 🤩",
-   "credit": "Sanjay Sir",
-   "logo": "https://ibb.co/fdWMyJZV",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ]
   },
   {
    "id": "app_next_topper",
