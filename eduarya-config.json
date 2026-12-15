@@ -1,5 +1,5 @@
 {
- "updated": 1797294695114,
+ "updated": 1797295039420,
  "apps": [
   {
    "id": "app_pw",
@@ -305,10 +305,11 @@
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://sachin.nexthope.cc.cd/",
+     "url": "https://youtube.com/@sachinacademy17?si=rLsMA1TnjfG_leMM",
      "best": false
     }
-   ]
+   ],
+   "logo": "https://i.ibb.co/WWhtYzGh/20261012-121212.jpg"
   },
   {
    "id": "app_toppers_wisdom",
