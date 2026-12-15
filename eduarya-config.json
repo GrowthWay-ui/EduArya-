@@ -1,5 +1,5 @@
 {
- "updated": 1797296013331,
+ "updated": 1797296035118,
  "apps": [
   {
    "id": "app_pw",
@@ -427,6 +427,19 @@
    "id": "app_mxnzmere",
    "name": "EduArya Eduteria",
    "credit": "Eduteria",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ]
+  },
+  {
+   "id": "app_mxnzn2mw",
+   "name": "EduArya Science Magnet",
+   "credit": "Science Magnet",
    "logo": "",
    "servers": [
     {
