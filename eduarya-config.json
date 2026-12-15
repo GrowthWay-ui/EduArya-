@@ -1,5 +1,5 @@
 {
- "updated": 1797296107180,
+ "updated": 1797296357854,
  "apps": [
   {
    "id": "app_pw",
@@ -189,6 +189,11 @@
     },
     {
      "name": "SERVER 2",
+     "url": "https://selectionway.streamfiles.eu.org/",
+     "best": false
+    },
+    {
+     "name": "SERVER 3",
      "url": "https://t.me/c/4300089119/140",
      "best": true
     }
@@ -252,6 +257,11 @@
      "name": "SERVER 1",
      "url": "https://studypanda.live/cdsjourney",
      "best": true
+    },
+    {
+     "name": "SERVER 2",
+     "url": "https://cds.streamfiles.eu.org/",
+     "best": false
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/42f6cc08117975bd6ec5864f-64248.avif"
