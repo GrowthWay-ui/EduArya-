@@ -1,5 +1,5 @@
 {
- "updated": 1797296757046,
+ "updated": 1797296759911,
  "apps": [
   {
    "id": "app_pw",
@@ -14,30 +14,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/6f362ccea6f291ce7ef54ae1-63434.avif"
-  },
-  {
-   "id": "app_next_topper",
-   "name": "EduArya NextTopper",
-   "credit": "Prashant Kirad",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/nexttoppers",
-     "best": false
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://nt.streamfiles.eu.org/",
-     "best": false
-    },
-    {
-     "name": "SERVER 3",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/f84787b3ba49676209800645-63459.avif"
   },
   {
    "id": "app_target_board",
@@ -65,6 +41,30 @@
      "best": true
     }
    ]
+  },
+  {
+   "id": "app_next_topper",
+   "name": "EduArya NextTopper",
+   "credit": "Prashant Kirad",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/nexttoppers",
+     "best": false
+    },
+    {
+     "name": "SERVER 2",
+     "url": "https://nt.streamfiles.eu.org/",
+     "best": false
+    },
+    {
+     "name": "SERVER 3",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/f84787b3ba49676209800645-63459.avif"
   },
   {
    "id": "app_science_and_fun",
