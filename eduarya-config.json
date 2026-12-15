@@ -1,5 +1,5 @@
 {
- "updated": 1797295829979,
+ "updated": 1797295835756,
  "apps": [
   {
    "id": "app_pw",
@@ -286,6 +286,19 @@
    "logo": "https://i.ibb.co/Qj798MHY/IMG-a4d9fd61-1a76-4154-aaa3-503cbd811ac8.jpg"
   },
   {
+   "id": "app_mxnzi7m3",
+   "name": "EduArya Utkarsh Classes",
+   "credit": "Utkarsh",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/utkarsh",
+     "best": true
+    }
+   ]
+  },
+  {
    "id": "app_yes_officer",
    "name": "EduArya Yes Officer",
    "credit": "Aashish Arora +2",
@@ -380,19 +393,6 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/tarungrover",
-     "best": true
-    }
-   ]
-  },
-  {
-   "id": "app_mxnzi7m3",
-   "name": "EduArya Utkarsh Classes",
-   "credit": "Utkarsh",
-   "logo": "",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/utkarsh",
      "best": true
     }
    ]
