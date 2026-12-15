@@ -1,5 +1,5 @@
 {
- "updated": 1797293428725,
+ "updated": 1797293497959,
  "apps": [
   {
    "id": "app_pw",
@@ -134,10 +134,11 @@
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://vidya.nexthope.cc.cd/",
-     "best": false
+     "url": "https://doravidyagram.edgeone.dev/",
+     "best": true
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/242b01688fd4e3f53b116359-63614.avif"
   },
   {
    "id": "app_mission_jeet",
