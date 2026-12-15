@@ -1,5 +1,5 @@
 {
- "updated": 1797260297475,
+ "updated": 1797293428725,
  "apps": [
   {
    "id": "app_pw",
@@ -119,21 +119,12 @@
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
-     "url": "https://asmultiverse.app/?tab=home&app=5eb393ee95fab7468a356fx5",
+     "name": "SERVER 1",
+     "url": "https://doraselectionway.edgeone.dev/",
      "best": true
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://selectionway.streamfiles.eu.org/",
-     "best": false
-    },
-    {
-     "name": "SERVER 3",
-     "url": "https://nexthope.site/sw/",
-     "best": false
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/dee848184a3b6f4d01600510-63470.avif"
   },
   {
    "id": "app_vidyagram",
