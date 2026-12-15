@@ -1,5 +1,5 @@
 {
- "updated": 1797295708520,
+ "updated": 1797295713216,
  "apps": [
   {
    "id": "app_pw",
@@ -123,6 +123,20 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/cbef83aea9fd11cf3a32f66d-63461.avif"
   },
   {
+   "id": "app_science_and_fun",
+   "name": "EduArya S&F",
+   "credit": "Ashu Ghai",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/scienceandfun",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
+  },
+  {
    "id": "app_vidyagram",
    "name": "EduArya Vidyagram",
    "credit": "Ankit Rajan",
@@ -154,20 +168,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/dee848184a3b6f4d01600510-63470.avif"
-  },
-  {
-   "id": "app_science_and_fun",
-   "name": "EduArya S&F",
-   "credit": "Ashu Ghai",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/scienceandfun",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
   },
   {
    "id": "app_mission_jeet",
