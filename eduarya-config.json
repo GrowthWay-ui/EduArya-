@@ -1,5 +1,5 @@
 {
- "updated": 1797294168190,
+ "updated": 1797294362744,
  "apps": [
   {
    "id": "app_pw",
@@ -197,9 +197,10 @@
     {
      "name": "SERVER 1",
      "url": "https://studyiq.streamfiles.eu.org/",
-     "best": false
+     "best": true
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/1e4e16be25e893bce9f07830-64244.avif"
   },
   {
    "id": "app_science_and_fun",
