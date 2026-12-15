@@ -1,5 +1,5 @@
 {
- "updated": 1797296379118,
+ "updated": 1797296424331,
  "apps": [
   {
    "id": "app_pw",
@@ -97,6 +97,11 @@
     },
     {
      "name": "SERVER 2",
+     "url": "https://nt.streamfiles.eu.org/",
+     "best": false
+    },
+    {
+     "name": "SERVER 3",
      "url": "https://t.me/c/4300089119/140",
      "best": true
     }
