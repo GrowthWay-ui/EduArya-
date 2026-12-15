@@ -1,5 +1,5 @@
 {
- "updated": 1797294362744,
+ "updated": 1797294401015,
  "apps": [
   {
    "id": "app_pw",
@@ -209,16 +209,12 @@
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
+     "name": "SERVER 1",
      "url": "https://studypanda.live/scienceandfun",
      "best": true
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://scienceandfun.nexthope.cc.cd/",
-     "best": false
     }
-   ]
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
   },
   {
    "id": "app_cds_journey",
