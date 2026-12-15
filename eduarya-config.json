@@ -1,5 +1,5 @@
 {
- "updated": 1797296570560,
+ "updated": 1797296574794,
  "apps": [
   {
    "id": "app_pw",
@@ -110,19 +110,6 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
   },
   {
-   "id": "app_mwubkbva",
-   "name": "EduArya CAREERWILL",
-   "credit": "Rakesh Yadav",
-   "logo": "",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ]
-  },
-  {
    "id": "app_mxnzf25c",
    "name": "EduArya Munil Sir",
    "credit": "Munil Sir",
@@ -163,6 +150,19 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/utkarsh",
+     "best": true
+    }
+   ]
+  },
+  {
+   "id": "app_mwubkbva",
+   "name": "EduArya CAREERWILL",
+   "credit": "Rakesh Yadav",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
    ]
