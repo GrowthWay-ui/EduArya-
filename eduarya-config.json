@@ -1,5 +1,5 @@
 {
- "updated": 1797295716461,
+ "updated": 1797295722396,
  "apps": [
   {
    "id": "app_pw",
@@ -151,6 +151,20 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/242b01688fd4e3f53b116359-63614.avif"
   },
   {
+   "id": "app_apna_college",
+   "name": "EduArya Apna College",
+   "credit": "Shradha Khapra",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/f8affee5944bce1236694a78-64242.avif"
+  },
+  {
    "id": "app_selection_way",
    "name": "Edu SELECTION WAY",
    "credit": "Gagan Pratap",
@@ -189,18 +203,17 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/8598ecbaadc8e48d1760cda5-64240.avif"
   },
   {
-   "id": "app_apna_college",
-   "name": "EduArya Apna College",
-   "credit": "Shradha Khapra",
-   "premium": false,
+   "id": "app_mxnzf25c",
+   "name": "EduArya Munil Sir",
+   "credit": "Munil Sir",
+   "logo": "",
    "servers": [
     {
      "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
+     "url": "https://studypanda.live/munilsir",
      "best": true
     }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/f8affee5944bce1236694a78-64242.avif"
+   ]
   },
   {
    "id": "app_studyiq",
@@ -215,19 +228,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/1e4e16be25e893bce9f07830-64244.avif"
-  },
-  {
-   "id": "app_mxnzf25c",
-   "name": "EduArya Munil Sir",
-   "credit": "Munil Sir",
-   "logo": "",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/munilsir",
-     "best": true
-    }
-   ]
   },
   {
    "id": "app_cds_journey",
