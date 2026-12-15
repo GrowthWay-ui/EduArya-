@@ -1,5 +1,5 @@
 {
- "updated": 1797296733011,
+ "updated": 1797296739521,
  "apps": [
   {
    "id": "app_pw",
@@ -286,6 +286,19 @@
    "logo": "https://i.ibb.co/xK33JrXF/20261012-120341.jpg"
   },
   {
+   "id": "app_mxo01wqi",
+   "name": "Disha Online Classes 🤩",
+   "credit": "Sanjay Sir",
+   "logo": "https://ibb.co/fdWMyJZV",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ]
+  },
+  {
    "id": "app_iit_school",
    "name": "EduArya IIT SCHOOL",
    "credit": "Manoj Chauhan (MC Sir)",
@@ -408,19 +421,6 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/tarungrover",
-     "best": true
-    }
-   ]
-  },
-  {
-   "id": "app_mxo01wqi",
-   "name": "Disha Online Classes 🤩",
-   "credit": "Sanjay Sir",
-   "logo": "https://ibb.co/fdWMyJZV",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
    ]
