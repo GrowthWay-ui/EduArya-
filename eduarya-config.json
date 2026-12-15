@@ -1,5 +1,5 @@
 {
- "updated": 1797296434558,
+ "updated": 1797296510155,
  "apps": [
   {
    "id": "app_pw",
@@ -481,17 +481,18 @@
  "tests": [
   {
    "id": "test_arya",
-   "name": "TESTArya",
-   "credit": "The AK",
+   "name": "TESTBOOK",
+   "credit": "Testbook",
    "description": "Official All India Test Series & Discussion Portal.",
    "premium": false,
    "servers": [
     {
-     "name": "⭐ BEST SERVER",
-     "url": "https://repeatermock.com/",
+     "name": "BEST SERVER",
+     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
-   ]
+   ],
+   "logo": "https://i.ibb.co/7xn8vDGk/1791789111635.png"
   }
  ],
  "books": [
