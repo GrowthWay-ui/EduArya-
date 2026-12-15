@@ -1,5 +1,5 @@
 {
- "updated": 1797295402770,
+ "updated": 1797295422910,
  "apps": [
   {
    "id": "app_pw",
@@ -242,16 +242,12 @@
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
+     "name": "SERVER 1",
      "url": "https://studypanda.live/vibrant",
      "best": true
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://vb.nexthope.cc.cd/",
-     "best": false
     }
-   ]
+   ],
+   "logo": "https://i.ibb.co/xK33JrXF/20261012-120341.jpg"
   },
   {
    "id": "app_iit_school",
