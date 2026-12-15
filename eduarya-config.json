@@ -1,5 +1,5 @@
 {
- "updated": 1797295840639,
+ "updated": 1797295847033,
  "apps": [
   {
    "id": "app_pw",
@@ -164,6 +164,19 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/242b01688fd4e3f53b116359-63614.avif"
   },
   {
+   "id": "app_mxnzi7m3",
+   "name": "EduArya Utkarsh Classes",
+   "credit": "Utkarsh",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/utkarsh",
+     "best": true
+    }
+   ]
+  },
+  {
    "id": "app_apna_college",
    "name": "EduArya Apna College",
    "credit": "Shradha Khapra",
@@ -228,19 +241,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/1e4e16be25e893bce9f07830-64244.avif"
-  },
-  {
-   "id": "app_mxnzi7m3",
-   "name": "EduArya Utkarsh Classes",
-   "credit": "Utkarsh",
-   "logo": "",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/utkarsh",
-     "best": true
-    }
-   ]
   },
   {
    "id": "app_cds_journey",
