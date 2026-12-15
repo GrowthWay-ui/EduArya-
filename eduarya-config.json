@@ -1,5 +1,5 @@
 {
- "updated": 1797295460243,
+ "updated": 1797295517821,
  "apps": [
   {
    "id": "app_pw",
@@ -318,6 +318,19 @@
     }
    ],
    "logo": "https://i.ibb.co/5h5x6G8P/20261012-121352.jpg"
+  },
+  {
+   "id": "app_mxnzbauw",
+   "name": "EduArya x Coding",
+   "credit": "EduArya",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.codextrms.in/",
+     "best": false
+    }
+   ]
   }
  ],
  "tests": [
