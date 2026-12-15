@@ -1,5 +1,5 @@
 {
- "updated": 1797295184380,
+ "updated": 1797295254930,
  "apps": [
   {
    "id": "app_pw",
@@ -273,16 +273,12 @@
    "premium": false,
    "servers": [
     {
-     "name": "SERVER 1 ⭐ BEST SERVER",
-     "url": "https://mastersahab.studypanda.live/",
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/mastersahab",
      "best": true
-    },
-    {
-     "name": "SERVER 2",
-     "url": "https://nexthope.site/mastersahab/index.html?__cf_chl_rt_tk=dj.BGi7CvtbqyouIi6vgTbN4bFyy1d5Q1gKkH5d13KI-1791217298-1.0.1.1-M2oINOi1gV9SHqtT0sqF47JMzWxZo3cArr8G.ExUeiU",
-     "best": false
     }
-   ]
+   ],
+   "logo": "https://i.ibb.co/Qj798MHY/IMG-a4d9fd61-1a76-4154-aaa3-503cbd811ac8.jpg"
   },
   {
    "id": "app_yes_officer",
