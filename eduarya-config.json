@@ -1,5 +1,5 @@
 {
- "updated": 1797293538824,
+ "updated": 1797293548998,
  "apps": [
   {
    "id": "app_pw",
@@ -112,6 +112,11 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/unacademy",
+     "best": false
+    },
+    {
+     "name": "SERVER 2",
+     "url": "https://t.me/c/4300089119/140",
      "best": true
     }
    ],
