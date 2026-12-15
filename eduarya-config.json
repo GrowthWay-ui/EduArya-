@@ -1,5 +1,5 @@
 {
- "updated": 1797295713216,
+ "updated": 1797295716461,
  "apps": [
   {
    "id": "app_pw",
@@ -104,6 +104,20 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/f84787b3ba49676209800645-63459.avif"
   },
   {
+   "id": "app_science_and_fun",
+   "name": "EduArya S&F",
+   "credit": "Ashu Ghai",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/scienceandfun",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
+  },
+  {
    "id": "app_unacademy",
    "name": "EduArya UNACADEMY",
    "credit": "Gaurav Munjal",
@@ -121,20 +135,6 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/cbef83aea9fd11cf3a32f66d-63461.avif"
-  },
-  {
-   "id": "app_science_and_fun",
-   "name": "EduArya S&F",
-   "credit": "Ashu Ghai",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/scienceandfun",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/390eeee7e2f4602a02d0b281-64246.avif"
   },
   {
    "id": "app_vidyagram",
