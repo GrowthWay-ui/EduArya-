@@ -1,5 +1,5 @@
 {
- "updated": 1797295561660,
+ "updated": 1797295624699,
  "apps": [
   {
    "id": "app_pw",
@@ -341,6 +341,19 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/exampur",
+     "best": true
+    }
+   ]
+  },
+  {
+   "id": "app_mxnzddum",
+   "name": "EduArya Sarthi IAS",
+   "credit": "@sarrthiias",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/sarrthiias",
      "best": true
     }
    ]
