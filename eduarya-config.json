@@ -1,5 +1,5 @@
 {
- "updated": 1797295835756,
+ "updated": 1797295840639,
  "apps": [
   {
    "id": "app_pw",
@@ -230,6 +230,19 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/1e4e16be25e893bce9f07830-64244.avif"
   },
   {
+   "id": "app_mxnzi7m3",
+   "name": "EduArya Utkarsh Classes",
+   "credit": "Utkarsh",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/utkarsh",
+     "best": true
+    }
+   ]
+  },
+  {
    "id": "app_cds_journey",
    "name": "EduArya CDS JOURNEY",
    "credit": "Anurag Tripathi",
@@ -284,19 +297,6 @@
     }
    ],
    "logo": "https://i.ibb.co/Qj798MHY/IMG-a4d9fd61-1a76-4154-aaa3-503cbd811ac8.jpg"
-  },
-  {
-   "id": "app_mxnzi7m3",
-   "name": "EduArya Utkarsh Classes",
-   "credit": "Utkarsh",
-   "logo": "",
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://studypanda.live/utkarsh",
-     "best": true
-    }
-   ]
   },
   {
    "id": "app_yes_officer",
