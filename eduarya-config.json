@@ -1,5 +1,5 @@
 {
- "updated": 1797295852664,
+ "updated": 1797295856164,
  "apps": [
   {
    "id": "app_pw",
@@ -177,20 +177,6 @@
    "logo": "https://user43441.na.imgto.link/public/20261012/242b01688fd4e3f53b116359-63614.avif"
   },
   {
-   "id": "app_apna_college",
-   "name": "EduArya Apna College",
-   "credit": "Shradha Khapra",
-   "premium": false,
-   "servers": [
-    {
-     "name": "SERVER 1",
-     "url": "https://t.me/c/4300089119/140",
-     "best": true
-    }
-   ],
-   "logo": "https://user43441.na.imgto.link/public/20261012/f8affee5944bce1236694a78-64242.avif"
-  },
-  {
    "id": "app_selection_way",
    "name": "Edu SELECTION WAY",
    "credit": "Gagan Pratap",
@@ -208,6 +194,20 @@
     }
    ],
    "logo": "https://user43441.na.imgto.link/public/20261012/dee848184a3b6f4d01600510-63470.avif"
+  },
+  {
+   "id": "app_apna_college",
+   "name": "EduArya Apna College",
+   "credit": "Shradha Khapra",
+   "premium": false,
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://t.me/c/4300089119/140",
+     "best": true
+    }
+   ],
+   "logo": "https://user43441.na.imgto.link/public/20261012/f8affee5944bce1236694a78-64242.avif"
   },
   {
    "id": "app_mission_jeet",
