@@ -1,5 +1,5 @@
 {
- "updated": 1797295730166,
+ "updated": 1797295787094,
  "apps": [
   {
    "id": "app_pw",
@@ -367,6 +367,19 @@
     {
      "name": "SERVER 1",
      "url": "https://studypanda.live/sarrthiias",
+     "best": true
+    }
+   ]
+  },
+  {
+   "id": "app_mxnzh3re",
+   "name": "EduArya Tarun Grover",
+   "credit": "Tarun Grover",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/tarungrover",
      "best": true
     }
    ]
