@@ -1,5 +1,5 @@
 {
- "updated": 1797295517821,
+ "updated": 1797295561660,
  "apps": [
   {
    "id": "app_pw",
@@ -329,6 +329,19 @@
      "name": "SERVER 1",
      "url": "https://studypanda.codextrms.in/",
      "best": false
+    }
+   ]
+  },
+  {
+   "id": "app_mxnzchp0",
+   "name": "EduArya Exampur",
+   "credit": "Exampur",
+   "logo": "",
+   "servers": [
+    {
+     "name": "SERVER 1",
+     "url": "https://studypanda.live/exampur",
+     "best": true
     }
    ]
   }
